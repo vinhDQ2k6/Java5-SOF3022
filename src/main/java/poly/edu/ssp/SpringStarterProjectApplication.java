@@ -3,7 +3,7 @@ package poly.edu.ssp;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-@SpringBootApplication
+@SpringBootApplication(scanBasePackages = {"poly.edu"})
 public class SpringStarterProjectApplication {
 
     public static void main(String[] args) {
