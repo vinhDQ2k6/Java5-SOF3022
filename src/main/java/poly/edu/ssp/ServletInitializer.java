@@ -4,18 +4,14 @@ import org.springframework.boot.builder.SpringApplicationBuilder;
 import org.springframework.boot.web.servlet.support.SpringBootServletInitializer;
 
 /**
- * WAR bootstrap configuration for external servlet containers.
+ * WAR init for external servlet container.
  */
 public class ServletInitializer extends SpringBootServletInitializer {
-
     /**
-     * Configures the application source for WAR deployment.
-     *
-     * @param application Spring application builder
-     * @return configured builder
+     * Register main app class
      */
     @Override
-    protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {
-        return application.sources(SpringStarterProjectApplication.class);
+    protected SpringApplicationBuilder configure(SpringApplicationBuilder app) {
+        return app.sources(SpringStarterProjectApplication.class);
     }
 }
