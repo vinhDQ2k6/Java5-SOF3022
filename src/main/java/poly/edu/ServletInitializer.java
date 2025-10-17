@@ -1,4 +1,4 @@
-package poly.edu.ssp;
+package poly.edu;
 
 import org.springframework.boot.builder.SpringApplicationBuilder;
 import org.springframework.boot.web.servlet.support.SpringBootServletInitializer;
