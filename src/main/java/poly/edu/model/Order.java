@@ -38,6 +38,6 @@ public class Order {
     private String address;
 
     @OneToMany(mappedBy = "order")
-    private Set<Orderdetail> orderdetails = new LinkedHashSet<>();
+    private Set<OrderDetail> orderDetails = new LinkedHashSet<>();
 
 }

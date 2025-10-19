@@ -37,9 +37,8 @@ public class Product {
     private Double price;
 
     @NotNull
-    @Temporal(TemporalType.DATE)
     @Column(name = "CreateDate", nullable = false)
-    private LocalDate createDate = LocalDate.now();
+    private LocalDate createDate;
 
     @NotNull
     @Column(name = "Available", nullable = false)
@@ -52,6 +51,6 @@ public class Product {
     private Category category;
 
     @OneToMany(mappedBy = "product")
-    private Set<Orderdetail> orderdetails = new LinkedHashSet<>();
+    private Set<OrderDetail> orderDetails = new LinkedHashSet<>();
 
 }
