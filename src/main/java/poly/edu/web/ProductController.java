@@ -29,6 +29,9 @@ public class ProductController {
                          @RequestParam("max") Optional<Double> max) {
         Double minPrice = min.orElse(0.0);
         Double maxPrice = max.orElse(Double.MAX_VALUE);
+        if (minPrice > maxPrice) {
+            return "redirect:/product/search";
+        }
 //        List<Product> items = dao.findByPrice(minPrice, maxPrice);
         List<Product> items = dao.findByPriceBetween(minPrice, maxPrice);
         if (items == null) items = Collections.emptyList();
